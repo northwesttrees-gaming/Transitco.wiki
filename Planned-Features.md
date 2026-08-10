@@ -1,6 +1,4 @@
-
-
-# Cars First Release
+# First Release
 The features will be in the first release.
 ## Rail Types
 - [x] Straight Rails 
