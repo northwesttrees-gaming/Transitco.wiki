@@ -2,21 +2,22 @@
 The features will be in the first release.
 ## Rail Types
 - [x] Straight Rails 
-- [ ] Corner Left Rails
-- [ ] Corner Right Rails
-- [ ] Down Grade Rails
-- [ ] Up Grade Rails
+- [x] Corner Left Rails
+- [x] Corner Right Rails
+- [x] Down Grade Rails
+- [x] Up Grade Rails
 
 ## Mechanics
-- [ ] Dyable Cars
+- [x] Dyable Cars
+- [ ] Crafting Station
 - [ ] Cargo Model Layers
 - [ ] Animated Wheels
 - [ ] Particle Effects
 - [ ] Locomotive Controls (Speed, Horn, Speed Drifting)
 
 ## Train Cars
+- [ ] Flat Car - 80% complete
 - [ ] Locomotive
-- [ ] Flat Car
 - [ ] Container Car
 
 # Trains
