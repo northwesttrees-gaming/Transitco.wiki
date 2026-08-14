@@ -1,11 +1,17 @@
 # First Release
 The features will be in the first release.
-## Rail Types
+## Blocks
 - [x] Straight Rails 
 - [x] Corner Left Rails
 - [x] Corner Right Rails
 - [x] Down Grade Rails
 - [x] Up Grade Rails
+- [ ] Train Signal Block
+- [ ] Signal Rails
+
+## Items
+- [ ] Rail Car Wrench
+- [ ] Cargo Tool (temporary item)
 
 ## Mechanics
 - [x] Dyable Cars
@@ -19,6 +25,11 @@ The features will be in the first release.
 - [ ] Flat Car - 80% complete
 - [ ] Locomotive
 - [ ] Container Car
+
+## Fixes Needed
+These things are publicly known from videos and are on my todo list for fixing.
+- [ ] Front Car Cargo Animation
+- [ ] First Car Spacing Issue (partly known cause fix needed though.)
 
 # Trains
 ## Car Types
