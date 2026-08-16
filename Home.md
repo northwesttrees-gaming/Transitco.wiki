@@ -2,6 +2,7 @@
 
 # Pages
 ### Important Pages
+- [Attribution](https://github.com/northwesttrees-gaming/Transitco/wiki/Attribution)
 - [Changelog](https://github.com/northwesttrees-gaming/Transitco/releases)
 - [Report Bug](https://github.com/northwesttrees-gaming/Transitco/issues)
 - [Suggestions]()
